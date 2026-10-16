@@ -76,7 +76,6 @@
     "prepare": "wireit",
     "prepare:convert-idl": "wireit",
     "prepare:generate-event-sets": "wireit",
-    "prepare:generate-css-style-properties": "wireit",
     "prepare:generate-js-globals": "wireit",
     "pretest": "npm run prepare && npm run wpt:init",
     "test": "npm-run-all --continue-on-error test:*",
@@ -101,16 +100,10 @@
       ]
     },
     "prepare:convert-idl": {
-      "command": "node ./scripts/webidl/convert.js",
-      "dependencies": [
-        "prepare:generate-css-style-properties"
-      ]
+      "command": "node ./scripts/webidl/convert.js"
     },
     "prepare:generate-event-sets": {
       "command": "node ./scripts/generate-event-sets.js"
-    },
-    "prepare:generate-css-style-properties": {
-      "command": "node ./scripts/generate-css-style-properties.js"
     },
     "prepare:generate-js-globals": {
       "command": "node ./scripts/generate-js-globals.js"
